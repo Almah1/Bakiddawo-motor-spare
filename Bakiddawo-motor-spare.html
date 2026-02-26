@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bakiddawo Motor Spares & Batteries</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════
+   KIBUYE MOTOR SPARES — ADVANCED CSS SYSTEM
+   Direction: Precision Industrial / Editorial
+   Palette: Near-black + Ember red + Warm steel
+   ═══════════════════════════════════════════ */
+
+:root {
+  --r: #D63A18;          /* primary ember red */
+  --r2: #B02E10;         /* deep red */
+  --r-glow: rgba(214,58,24,0.18);
+  --ink: #080808;        /* near-black base */
+  --ink2: #111111;
+  --ink3: #191919;
+  --surface: #141414;
+  --surface2: #1c1c1c;
+  --wire: #2a2a2a;       /* border colour */
+  --wire2: #222;
+  --text: #e8e4df;       /* warm off-white */
+  --sub: #7a7570;        /* muted warm grey */
+  --gold: #c9952a;
+  --go: #2ab573;
+  --white: #faf8f5;
+
+  /* spacing tokens */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px;
+  --s5: 20px; --s6: 28px; --s7: 40px; --s8: 60px;
+
+  /* type scale */
+  --display: clamp(2.4rem, 6vw, 5.2rem);
+  --h1: clamp(1.8rem, 4vw, 3rem);
+  --h2: clamp(1.3rem, 2.5vw, 1.8rem);
+  --body: 0.875rem;
+  --small: 0.75rem;
+  --micro: 0.68rem;
+
+  --radius: 0;  /* sharp corners throughout */
+  --nav-h: 54px;
+  --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── RESET ─────────────────────────── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  background: var(--ink);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: var(--body);
+  line-height: 1.55;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── SCROLLBAR ─────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--ink2); }
+::-webkit-scrollbar-thumb { background: var(--r); }
+
+/* ── NOISE TEXTURE OVERLAY ─────────── */
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  opacity: 0.018;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
+
+/* ── TYPOGRAPHY SYSTEM ─────────────── */
+.t-display {
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--display);
+  font-weight: 700;
+  line-height: 0.92;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+.t-h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--h1);
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+.t-h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--h2);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.t-label {
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--micro);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--r);
+}
+.t-accent { color: var(--r); }
+
+/* ── NAV ───────────────────────────── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  height: var(--nav-h);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 var(--s7);
+  background: rgba(8,8,8,0.96);
+  backdrop-filter: blur(16px) saturate(180%);
+  border-bottom: 1px solid var(--wire);
+}
+nav::after {
+  content: '';
+  position: absolute; bottom: -1px; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, var(--r), var(--r2) 60%, transparent);
+}
+.nav-logo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.1rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--white); text-decoration: none;
+  display: flex; align-items: center; gap: var(--s2);
+}
+.nav-logo::before {
+  content: '';
+  display: inline-block; width: 8px; height: 8px;
+  background: var(--r);
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
+.nav-logo span { color: var(--r); }
+.nav-links { display: flex; gap: var(--s6); list-style: none; }
+.nav-links a {
+  color: var(--sub); text-decoration: none;
+  font-size: var(--micro); font-weight: 400;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  cursor: pointer; transition: color var(--transition);
+  position: relative; padding-bottom: 2px;
+}
+.nav-links a::after {
+  content: ''; position: absolute; bottom: 0; left: 0;
+  width: 0; height: 1px; background: var(--r);
+  transition: width var(--transition);
+}
+.nav-links a:hover { color: var(--white); }
+.nav-links a:hover::after { width: 100%; }
+.nav-cta {
+  background: var(--r); color: var(--white);
+  border: none; padding: 7px 16px;
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--micro); font-weight: 500;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  cursor: pointer; text-decoration: none;
+  transition: background var(--transition);
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+.nav-cta:hover { background: var(--r2); }
+.hamburger { display: none; flex-direction: column; gap: 4px; cursor: pointer; }
+.hamburger span { width: 20px; height: 1.5px; background: var(--text); transition: var(--transition); display: block; }
+.mobile-menu {
+  display: none; position: fixed;
+  top: var(--nav-h); left: 0; right: 0; z-index: 199;
+  background: var(--ink2);
+  border-bottom: 1px solid var(--wire);
+  padding: var(--s6) var(--s7);
+  flex-direction: column; gap: var(--s5);
+}
+.mobile-menu.open { display: flex; animation: slideDown 0.2s ease; }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+.mobile-menu a {
+  color: var(--text); text-decoration: none;
+  font-size: var(--small); font-weight: 400;
+  letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+}
+
+/* ── PAGES ─────────────────────────── */
+.page { display: none; padding-top: var(--nav-h); min-height: 100vh; }
+.page.active { display: block; }
+
+/* ── BREADCRUMB ─────────────────────── */
+.breadcrumb {
+  padding: var(--s3) var(--s7);
+  background: var(--ink2);
+  border-bottom: 1px solid var(--wire2);
+  font-size: var(--micro); letter-spacing: 0.1em;
+  color: var(--sub); text-transform: uppercase;
+}
+.breadcrumb span { color: var(--r); }
+
+/* ── SECTION CHROME ─────────────────── */
+section { padding: var(--s8) var(--s7); position: relative; }
+section.alt { background: var(--ink2); }
+
+.sec-head { margin-bottom: var(--s7); }
+.sec-head .t-label { margin-bottom: var(--s2); display: flex; align-items: center; gap: var(--s3); }
+.sec-head .t-label::before { content: ''; width: 24px; height: 1px; background: var(--r); display: inline-block; }
+.sec-head .t-h1 { margin-bottom: var(--s3); }
+.sec-sub {
+  font-size: var(--body); color: var(--sub);
+  max-width: 480px; line-height: 1.65;
+  font-weight: 300; font-style: italic;
+}
+
+/* ── BUTTONS ────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; gap: var(--s2);
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--small); font-weight: 500;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  text-decoration: none; border: none; cursor: pointer;
+  transition: all var(--transition);
+  padding: 9px 20px; white-space: nowrap;
+}
+.btn-red { background: var(--r); color: var(--white); }
+.btn-red:hover { background: var(--r2); transform: translateY(-1px); }
+.btn-ghost {
+  background: transparent; color: var(--text);
+  border: 1px solid var(--wire);
+}
+.btn-ghost:hover { border-color: var(--r); color: var(--r); }
+.btn-wa {
+  background: #22C55E; color: var(--white);
+  width: 100%; justify-content: center;
+  font-size: var(--small);
+}
+.btn-wa:hover { background: #16A34A; }
+.btn-white { background: var(--white); color: var(--r); }
+.btn-white:hover { background: var(--ink); color: var(--white); }
+.btn-ghost-white {
+  background: transparent; color: var(--white);
+  border: 1px solid rgba(255,255,255,0.3);
+}
+.btn-ghost-white:hover { border-color: var(--white); }
+
+/* ── HERO ───────────────────────────── */
+.hero {
+  min-height: calc(88vh - var(--nav-h));
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 0;
+  overflow: hidden;
+  position: relative;
+}
+.hero-left {
+  padding: var(--s8) var(--s7);
+  position: relative; z-index: 2;
+}
+.hero-right {
+  position: relative;
+  height: 100%;
+  min-height: 480px;
+  background: var(--ink2);
+  overflow: hidden;
+  clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%);
+}
+.hero-right-inner {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column; gap: var(--s4);
+  padding: var(--s8);
+}
+.hero-right::before {
+  content: '';
+  position: absolute; inset: 0; z-index: 1;
+  background:
+    radial-gradient(ellipse 80% 60% at 60% 40%, rgba(214,58,24,0.12) 0%, transparent 70%),
+    repeating-linear-gradient(
+      -45deg, transparent, transparent 14px,
+      rgba(255,255,255,0.012) 14px, rgba(255,255,255,0.012) 15px
+    );
+}
+.hero-big-icon {
+  font-size: 7rem; filter: drop-shadow(0 0 40px rgba(214,58,24,0.3));
+  animation: iconFloat 4s ease-in-out infinite;
+}
+@keyframes iconFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.hero-icon-row {
+  display: flex; gap: var(--s4); z-index: 2;
+}
+.hero-icon-chip {
+  background: rgba(20,20,20,0.85);
+  border: 1px solid var(--wire);
+  backdrop-filter: blur(8px);
+  padding: var(--s2) var(--s4);
+  font-size: 1.6rem;
+  transition: border-color var(--transition);
+}
+.hero-icon-chip:hover { border-color: var(--r); }
+
+.hero-tag {
+  display: inline-flex; align-items: center; gap: var(--s2);
+  background: var(--r-glow); border: 1px solid rgba(214,58,24,0.3);
+  padding: var(--s1) var(--s4);
+  font-size: var(--micro); letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--r);
+  margin-bottom: var(--s5);
+}
+.hero-tag::before { content: ''; width: 5px; height: 5px; background: var(--r); border-radius: 50%; animation: blink 1.6s infinite; }
+@keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+.hero-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--display);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--s5);
+}
+.hero-title .line-accent {
+  color: var(--r);
+  display: block;
+  font-weight: 300;
+  font-style: italic;
+}
+.hero-body {
+  font-size: var(--body); color: var(--sub);
+  font-weight: 300; font-style: italic;
+  max-width: 360px; line-height: 1.7;
+  margin-bottom: var(--s6);
+}
+.hero-actions { display: flex; gap: var(--s3); flex-wrap: wrap; margin-bottom: var(--s7); }
+.hero-stats {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--wire);
+  padding-top: var(--s5);
+}
+.stat {
+  padding: var(--s3) var(--s4) var(--s3) 0;
+  border-right: 1px solid var(--wire);
+}
+.stat:last-child { border-right: none; }
+.stat-n {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.8rem; font-weight: 700;
+  color: var(--r); line-height: 1;
+  display: block; margin-bottom: 2px;
+}
+.stat-l { font-size: var(--micro); letter-spacing: 0.1em; text-transform: uppercase; color: var(--sub); }
+
+/* ── PRODUCT CARDS ──────────────────── */
+.grid-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1px;
+  background: var(--wire2);
+  border: 1px solid var(--wire2);
+}
+.product-card {
+  background: var(--surface);
+  transition: background var(--transition);
+  position: relative;
+  overflow: hidden;
+  display: flex; flex-direction: column;
+}
+.product-card:hover { background: var(--surface2); }
+.product-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--r);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+.product-card:hover::before { transform: scaleX(1); }
+.product-thumb {
+  height: 150px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3.2rem;
+  position: relative; overflow: hidden;
+  background: var(--ink3);
+}
+.product-thumb::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.4));
+}
+.thumb-b { background: linear-gradient(150deg, #0b0b18, #1a2540); }
+.thumb-e { background: linear-gradient(150deg, #150802, #2a1000); }
+.thumb-k { background: linear-gradient(150deg, #080f08, #0e200e); }
+.thumb-f { background: linear-gradient(150deg, #111000, #221e00); }
+.thumb-t { background: linear-gradient(150deg, #0d0d0d, #1a1a1a); }
+.product-badge-pill {
+  position: absolute; top: var(--s3); left: var(--s3); z-index: 2;
+  background: var(--r); color: var(--white);
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.6rem; font-weight: 500;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 2px 7px;
+}
+.product-body { padding: var(--s4); flex: 1; display: flex; flex-direction: column; }
+.p-cat {
+  font-size: 0.62rem; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--r);
+  margin-bottom: var(--s1);
+}
+.p-name {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.02em;
+  line-height: 1.1; margin-bottom: var(--s2);
+}
+.p-desc {
+  font-size: 0.78rem; color: var(--sub);
+  line-height: 1.5; flex: 1;
+  font-weight: 300; margin-bottom: var(--s3);
+}
+.p-price {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.15rem; font-weight: 700;
+  color: var(--gold); margin-bottom: var(--s3);
+  display: flex; align-items: baseline; gap: var(--s2);
+}
+.p-price small { font-size: 0.7rem; color: var(--sub); font-family: 'DM Sans', sans-serif; font-weight: 300; }
+
+/* ── SEARCH BAR ─────────────────────── */
+.search-row {
+  display: flex; gap: 0; margin-bottom: var(--s6);
+  border: 1px solid var(--wire);
+  transition: border-color var(--transition);
+}
+.search-row:focus-within { border-color: var(--r); }
+.search-row input {
+  flex: 1; background: var(--surface);
+  border: none; color: var(--text);
+  padding: 10px var(--s5);
+  font-family: 'DM Sans', sans-serif;
+  font-size: var(--body); outline: none;
+}
+.search-row input::placeholder { color: var(--sub); font-style: italic; }
+.search-row button {
+  background: var(--r); border: none;
+  color: var(--white); padding: 10px var(--s5);
+  cursor: pointer; font-size: 0.9rem;
+  transition: background var(--transition);
+}
+.search-row button:hover { background: var(--r2); }
+
+/* ── FILTER PILLS ───────────────────── */
+.filter-strip {
+  display: flex; gap: var(--s2); flex-wrap: wrap; margin-bottom: var(--s6);
+}
+.f-btn {
+  background: transparent;
+  color: var(--sub); border: 1px solid var(--wire);
+  padding: 5px 13px;
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--micro); font-weight: 400;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  cursor: pointer; transition: all var(--transition);
+}
+.f-btn:hover, .f-btn.active {
+  background: var(--r); color: var(--white); border-color: var(--r);
+}
+
+/* ── BATTERY PAGE ───────────────────── */
+.battery-intro {
+  background: var(--ink2);
+  border-bottom: 1px solid var(--wire);
+  padding: var(--s7) var(--s7);
+  display: flex; align-items: center; justify-content: space-between;
+  gap: var(--s7); flex-wrap: wrap;
+  position: relative; overflow: hidden;
+}
+.battery-intro::after {
+  content: '⚡'; position: absolute; right: -20px; top: 50%;
+  transform: translateY(-50%);
+  font-size: 18rem; opacity: 0.025; pointer-events: none;
+  line-height: 1;
+}
+.grid-battery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--s5);
+}
+.battery-card {
+  background: var(--surface);
+  border: 1px solid var(--wire);
+  padding: var(--s6);
+  transition: all var(--transition);
+  position: relative; overflow: hidden;
+}
+.battery-card:hover { border-color: #3b6ee8; background: var(--surface2); }
+.battery-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, #3b6ee8, #7b9fff);
+}
+.b-brand {
+  display: inline-block;
+  background: var(--ink3); color: var(--gold);
+  border: 1px solid rgba(201,149,42,0.3);
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.62rem; letter-spacing: 0.14em;
+  text-transform: uppercase; padding: 2px 8px;
+  margin-bottom: var(--s3);
+}
+.b-icon { font-size: 2rem; margin-bottom: var(--s3); display: block; }
+.b-name {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.1rem; font-weight: 600;
+  text-transform: uppercase; margin-bottom: var(--s3);
+  line-height: 1.1;
+}
+.b-specs { list-style: none; margin: var(--s3) 0; }
+.b-specs li {
+  font-size: 0.78rem; color: var(--sub);
+  padding: 5px 0; border-bottom: 1px solid var(--wire2);
+  display: flex; gap: var(--s2); align-items: center;
+  font-weight: 300;
+}
+.b-specs li::before { content: '✓'; color: var(--go); font-size: 0.7rem; flex-shrink: 0; }
+.b-price {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.3rem; font-weight: 700;
+  color: var(--gold); margin: var(--s4) 0 var(--s3);
+}
+
+/* ── SERVICES GRID ──────────────────── */
+.grid-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1px; background: var(--wire2);
+  border: 1px solid var(--wire2);
+}
+.service-card {
+  background: var(--surface);
+  padding: var(--s6);
+  transition: background var(--transition);
+  position: relative; overflow: hidden;
+}
+.service-card:hover { background: var(--surface2); }
+.service-card:hover .s-num { opacity: 0.25; }
+.s-num {
+  font-family: 'Oswald', sans-serif;
+  font-size: 3.5rem; font-weight: 700;
+  color: var(--r); opacity: 0.08;
+  line-height: 1; margin-bottom: var(--s2);
+  transition: opacity var(--transition);
+}
+.s-icon { font-size: 1.4rem; margin-bottom: var(--s3); display: block; }
+.s-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  margin-bottom: var(--s3);
+}
+.s-desc { font-size: 0.8rem; color: var(--sub); line-height: 1.6; font-weight: 300; }
+
+/* ── ABOUT LAYOUT ───────────────────── */
+.about-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border: 1px solid var(--wire);
+}
+.about-visual-side {
+  background: var(--ink2);
+  position: relative; overflow: hidden;
+  min-height: 380px;
+  display: flex; align-items: center; justify-content: center;
+}
+.about-visual-side::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(214,58,24,0.08), transparent 70%);
+}
+.about-big-icon { font-size: 7rem; position: relative; z-index: 1; }
+.about-years {
+  position: absolute; bottom: 0; right: 0;
+  background: var(--r); padding: var(--s4) var(--s5);
+  text-align: center;
+}
+.about-years .n {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2.5rem; font-weight: 700; display: block; line-height: 1;
+}
+.about-years .l { font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85; }
+.about-text-side {
+  padding: var(--s7);
+  border-left: 1px solid var(--wire);
+}
+.about-body { font-size: var(--body); color: var(--sub); line-height: 1.75; font-weight: 300; margin-bottom: var(--s5); }
+.feature-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: var(--s3); margin-top: var(--s5);
+}
+.feat {
+  display: flex; gap: var(--s3); align-items: flex-start;
+  padding: var(--s3);
+  border: 1px solid var(--wire2);
+  transition: border-color var(--transition);
+}
+.feat:hover { border-color: var(--r); }
+.feat-icon {
+  width: 28px; height: 28px; flex-shrink: 0;
+  background: var(--r-glow); border: 1px solid rgba(214,58,24,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.85rem;
+}
+.feat strong { display: block; font-size: 0.8rem; font-weight: 500; margin-bottom: 2px; }
+.feat span { font-size: 0.72rem; color: var(--sub); font-weight: 300; }
+
+/* ── GALLERY ────────────────────────── */
+.gallery-mosaic {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 160px;
+  gap: 2px;
+  background: var(--wire2);
+}
+.gal-item {
+  background: var(--surface);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.5rem; cursor: pointer;
+  overflow: hidden; position: relative;
+  transition: opacity var(--transition);
+}
+.gal-item:hover .gal-hover { opacity: 1; }
+.gal-item.span2 { grid-column: span 2; }
+.gal-item.spanr { grid-row: span 2; }
+.gal-hover {
+  position: absolute; inset: 0;
+  background: rgba(214,58,24,0.75);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.22s;
+}
+.gal-hover span {
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.85rem; font-weight: 500;
+  letter-spacing: 0.12em; text-transform: uppercase;
+}
+
+/* ── CONTACT ────────────────────────── */
+.contact-wrap {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0; border: 1px solid var(--wire);
+}
+.contact-info-side {
+  padding: var(--s7);
+  border-right: 1px solid var(--wire);
+}
+.c-item {
+  display: flex; gap: var(--s4); align-items: flex-start;
+  padding: var(--s4) 0;
+  border-bottom: 1px solid var(--wire2);
+}
+.c-item:last-of-type { border-bottom: none; }
+.c-icon {
+  width: 36px; height: 36px; flex-shrink: 0;
+  background: var(--r-glow);
+  border: 1px solid rgba(214,58,24,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+}
+.c-detail strong {
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.8rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  display: block; margin-bottom: 3px;
+}
+.c-detail span, .c-detail a {
+  font-size: 0.82rem; color: var(--sub);
+  text-decoration: none; font-weight: 300;
+}
+.c-detail a:hover { color: var(--r); }
+.hours-grid { margin-top: var(--s5); }
+.hours-grid h5 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--sub);
+  margin-bottom: var(--s3);
+}
+.h-row {
+  display: flex; justify-content: space-between;
+  padding: 7px 0; border-bottom: 1px solid var(--wire2);
+  font-size: 0.8rem;
+}
+.h-row .open { color: var(--go); font-weight: 500; }
+.map-box {
+  width: 100%; height: 220px;
+  border: 1px solid var(--wire); margin-top: var(--s5);
+  overflow: hidden;
+}
+.map-box iframe { width: 100%; height: 100%; border: none; }
+.contact-form-side { padding: var(--s7); }
+.contact-form-side h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  margin-bottom: var(--s6);
+}
+.form-row { margin-bottom: var(--s4); }
+.form-row label {
+  display: block; font-size: var(--micro);
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--sub); margin-bottom: 6px;
+}
+.form-row input, .form-row textarea, .form-row select {
+  width: 100%; background: var(--ink2);
+  border: 1px solid var(--wire); color: var(--text);
+  padding: 9px 13px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: var(--body); font-weight: 300;
+  outline: none; transition: border-color var(--transition);
+}
+.form-row input:focus, .form-row textarea:focus, .form-row select:focus { border-color: var(--r); }
+.form-row textarea { height: 100px; resize: none; }
+.form-row select option { background: var(--ink2); }
+
+/* ── CTA BAND ───────────────────────── */
+.cta-band {
+  background: var(--r);
+  padding: var(--s7) var(--s7);
+  display: flex; align-items: center;
+  justify-content: space-between; gap: var(--s6);
+  flex-wrap: wrap;
+  position: relative; overflow: hidden;
+}
+.cta-band::before {
+  content: '';
+  position: absolute; right: -60px; top: -60px;
+  width: 220px; height: 220px;
+  border: 40px solid rgba(255,255,255,0.06);
+  border-radius: 50%;
+}
+.cta-band::after {
+  content: '';
+  position: absolute; right: 60px; bottom: -80px;
+  width: 180px; height: 180px;
+  border: 30px solid rgba(255,255,255,0.04);
+  border-radius: 50%;
+}
+.cta-text .t-label { color: rgba(255,255,255,0.65); }
+.cta-text .t-label::before { background: rgba(255,255,255,0.4); }
+.cta-text h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 700; text-transform: uppercase;
+  line-height: 1; margin: var(--s2) 0 var(--s2);
+}
+.cta-text p { font-size: var(--body); opacity: 0.85; font-weight: 300; }
+.cta-btns { display: flex; gap: var(--s3); flex-wrap: wrap; z-index: 1; }
+
+/* ── FLOATING ACTIONS ───────────────── */
+.fab-wa {
+  position: fixed; bottom: 20px; right: 20px; z-index: 300;
+  width: 50px; height: 50px;
+  background: #22C55E;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; text-decoration: none;
+  box-shadow: 0 2px 16px rgba(34,197,94,0.45);
+  animation: fabPulse 2.5s ease-in-out infinite;
+  transition: transform var(--transition);
+}
+.fab-wa:hover { transform: scale(1.08); }
+@keyframes fabPulse {
+  0%,100% { box-shadow: 0 2px 16px rgba(34,197,94,0.4); }
+  50% { box-shadow: 0 2px 28px rgba(34,197,94,0.7), 0 0 0 8px rgba(34,197,94,0.08); }
+}
+.fab-call {
+  position: fixed; bottom: 82px; right: 20px; z-index: 300;
+  width: 42px; height: 42px;
+  background: var(--r); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; text-decoration: none;
+  box-shadow: 0 2px 12px rgba(214,58,24,0.4);
+  transition: transform var(--transition);
+}
+.fab-call:hover { transform: scale(1.08); }
+
+/* ── FOOTER ─────────────────────────── */
+footer {
+  background: var(--ink2);
+  border-top: 1px solid var(--wire);
+  padding: var(--s7) var(--s7) var(--s5);
+}
+footer::before {
+  content: ''; display: block; height: 2px;
+  background: linear-gradient(90deg, var(--r) 0%, transparent 60%);
+  margin-bottom: var(--s7);
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: var(--s7); margin-bottom: var(--s6);
+}
+.footer-brand { }
+.footer-logo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.05rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--white); margin-bottom: var(--s4);
+  display: flex; align-items: center; gap: var(--s2);
+}
+.footer-logo::before {
+  content: '';
+  display: inline-block; width: 7px; height: 7px;
+  background: var(--r);
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
+.footer-logo span { color: var(--r); }
+.footer-tagline { font-size: 0.78rem; color: var(--sub); line-height: 1.6; font-weight: 300; font-style: italic; margin-bottom: var(--s5); max-width: 280px; }
+.footer-actions { display: flex; gap: var(--s2); }
+.footer-col h5 {
+  font-family: 'Oswald', sans-serif;
+  font-size: var(--micro); font-weight: 500;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--sub); margin-bottom: var(--s4);
+  padding-bottom: var(--s2);
+  border-bottom: 1px solid var(--wire2);
+}
+.footer-col ul { list-style: none; }
+.footer-col li { margin-bottom: var(--s2); }
+.footer-col a {
+  color: var(--sub); text-decoration: none;
+  font-size: 0.8rem; font-weight: 300;
+  cursor: pointer; transition: color var(--transition);
+}
+.footer-col a:hover { color: var(--r); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: var(--s4); border-top: 1px solid var(--wire2);
+  font-size: 0.72rem; color: var(--sub);
+}
+
+/* ── ANIMATIONS ─────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-in { animation: fadeUp 0.45s ease both; }
+.d1 { animation-delay: 0.05s; }
+.d2 { animation-delay: 0.12s; }
+.d3 { animation-delay: 0.20s; }
+.d4 { animation-delay: 0.30s; }
+
+/* ── HIDDEN / FILTER ────────────────── */
+.hidden-item { display: none !important; }
+
+/* ── RESPONSIVE ─────────────────────── */
+@media (max-width: 960px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  nav { padding: 0 var(--s6); }
+  section { padding: var(--s7) var(--s6); }
+  .hero { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  .hero-left { padding: var(--s7) var(--s6); }
+  .hero-stats { grid-template-columns: repeat(2, 1fr); }
+  .about-split { grid-template-columns: 1fr; }
+  .about-visual-side { min-height: 200px; }
+  .about-text-side { border-left: none; border-top: 1px solid var(--wire); }
+  .contact-wrap { grid-template-columns: 1fr; }
+  .contact-info-side { border-right: none; border-bottom: 1px solid var(--wire); }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: var(--s5); }
+  .cta-band { flex-direction: column; align-items: flex-start; }
+  .gallery-mosaic { grid-template-columns: repeat(2, 1fr); }
+  .gal-item.span2 { grid-column: span 1; }
+  .gal-item.spanr { grid-row: span 1; }
+}
+@media (max-width: 600px) {
+  :root { --nav-h: 50px; }
+  section { padding: var(--s6) var(--s5); }
+  .hero-left { padding: var(--s6) var(--s5); }
+  .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 0; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; gap: var(--s2); text-align: center; }
+  nav { padding: 0 var(--s5); }
+  .breadcrumb { padding: var(--s2) var(--s5); }
+  .fab-wa { width: 46px; height: 46px; font-size: 1.2rem; }
+  .fab-call { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/256784116809?text=Hello!%20I%20want%20to%20order%20from%20Kibuye%20Motor%20Spares" class="fab-wa" target="_blank" title="Order on WhatsApp">💬</a>
+<a href="tel:+256784116809" class="fab-call" title="Call Us">📞</a>
+
+<!-- NAVIGATION -->
+<nav>
+  <a class="nav-logo" href="#" onclick="showPage('home')">KIBUYE <span>MOTOR</span></a>
+  <ul class="nav-links">
+    <li><a onclick="showPage('home')">Home</a></li>
+    <li><a onclick="showPage('products')">Products</a></li>
+    <li><a onclick="showPage('batteries')">Batteries</a></li>
+    <li><a onclick="showPage('services')">Services</a></li>
+    <li><a onclick="showPage('gallery')">Gallery</a></li>
+    <li><a onclick="showPage('about')">About</a></li>
+    <li><a onclick="showPage('contact')">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/256784116809" target="_blank" class="nav-cta">Order Now</a>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a 
+  onclick="showPage('home'); toggleMenu()">🏠 Home</a>
+  <a onclick="showPage('products'); toggleMenu()">🔧 Products</a>
+  <a onclick="showPage('batteries'); toggleMenu()">🔋 Batteries</a>
+  <a onclick="showPage('services'); toggleMenu()">⚙️ Services</a>
+  <a onclick="showPage('gallery'); toggleMenu()">📸 Gallery</a>
+  <a onclick="showPage('about'); toggleMenu()">ℹ️ About Us</a>
+  <a onclick="showPage('contact'); toggleMenu()">📞 Contact</a>
+  <a href="https://wa.me/256784116809" target="_blank" style="color:#25D366">💬 WhatsApp Order</a>
+</div>
+
+<!-- ============= HOME PAGE ============= -->
+<div id="page-home" class="page active">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-tag animate-in d1"> Kibuye, Near Muganzilwazza — Kampala</div>
+      <h1 class="hero-title animate-in d2">Bakiddawo Motor<span class="line-accent">Spares &amp; Batteries</span></h1>
+      <p class="hero-body animate-in d3">Your trusted source for quality car, truck &amp; motorcycle spare parts in Kibuye, Kampala. Fast service, fair prices, expert advice.</p>
+      <div class="hero-actions animate-in d4">
+        <a href="https://wa.me/256784116809?text=Hello!%20I%20need%20a%20spare%20part" class="btn btn-red" target="_blank">💬 Order on WhatsApp</a>
+        <a onclick="showPage('products')" class="btn btn-ghost">Browse Parts</a>
+      </div>
+      <div class="hero-stats animate-in d4">
+        <div class="stat"><span class="stat-n">10+</span><span class="stat-l">Years</span></div>
+        <div class="stat"><span class="stat-n">5K+</span><span class="stat-l">Parts</span></div>
+        <div class="stat"><span class="stat-n">3K+</span><span class="stat-l">Customers</span></div>
+        <div class="stat"><span class="stat-n">7</span><span class="stat-l">Days/Week</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-right-inner">
+        <div class="hero-big-icon">🔧</div>
+        <div class="hero-icon-row">
+          <div class="hero-icon-chip">🔋</div>
+          <div class="hero-icon-chip">⚙️</div>
+          <div class="hero-icon-chip">🛑</div>
+          <div class="hero-icon-chip">🏍️</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED PRODUCTS -->
+  <section>
+    <div class="sec-head">
+      <div class="t-label">🔥 Hot Products</div>
+      <div class="t-h1">Featured <span class="t-accent">Products</span></div>
+      <p class="sec-sub">Our most popular spare parts and batteries. Quality guaranteed, best prices in Kibuye.</p>
+    </div>
+    <div class="grid-products">
+      <div class="product-card">
+        <div class="product-thumb thumb-b"><div class="gallery-bg bg4">🔋</div></div>
+        <div class="product-badge-pill">HOT</div>
+        <div class="product-body">
+          <div class="p-cat">Batteries</div>
+          <div class="p-name">Exide Car Battery 70Ah</div>
+          <div class="p-desc">Maintenance-free. Fits most Japanese & European cars. Long-lasting performance.</div>
+          <div class="p-price">UGX 280,000 <small>/ unit</small></div>
+          <a href="https://wa.me/256784116809?text=I%20want%20to%20order%20Exide%20Car%20Battery%2070Ah" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb thumb-e"><div class="gallery-bg bg3">⚙️</div></div>
+        <div class="product-badge-pill">POPULAR</div>
+        <div class="product-body">
+          <div class="p-cat">Engine Parts</div>
+          <div class="p-name">Engine Oil Filter (Toyota)</div>
+          <div class="p-desc">Genuine-quality oil filter for Toyota Harrier, Prado, RAV4 & Hiace.</div>
+          <div class="p-price">UGX 25,000 <small>/ unit</small></div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Toyota%20Engine%20Oil%20Filter" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb thumb-k"><div class="gallery-bg bg2">🛞</div></div>
+        <div class="product-body">
+          <div class="p-cat">Brake Parts</div>
+          <div class="p-name">Brake Pads Set (Front)</div>
+          <div class="p-desc">High-performance brake pads for cars & SUVs. Fits multiple models.</div>
+          <div class="p-price">UGX 55,000 <small>/ set</small></div>
+          <a href="https://wa.me/256784116809?text=I%20want%20to%20order%20Brake%20Pads%20Set" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb thumb-t"><div class="gallery-bg bg6">🏍️</div></div>
+        <div class="product-badge-pill">NEW</div>
+        <div class="product-body">
+          <div class="p-cat">Motorcycle Parts</div>
+          <div class="p-name">Boda Boda Spark Plug</div>
+          <div class="p-desc">Universal spark plug for Honda, Bajaj, Lifan & more motorcycles.</div>
+          <div class="p-price">UGX 8,000 <small>/ unit</small></div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Boda%20Spark%20Plug" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div style="text-align:center;margin-top:var(--s6)">
+      <a onclick="showPage('products')" class="btn btn-red">View All Products →</a>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="alt">
+    <div class="sec-head">
+      <div class="t-label">Why Choose Us</div>
+      <div class="t-h1">Your <span class="t-accent">Trusted</span> Partner</div>
+      <p class="sec-sub">We've been serving Kibuye and Kampala with genuine, quality motor spare parts for over a decade.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feat"><div class="feat-icon">✅</div><div><strong>Genuine Quality Parts</strong><span>All parts sourced from trusted suppliers</span></div></div>
+      <div class="feat"><div class="feat-icon">💰</div><div><strong>Best Prices in Kibuye</strong><span>Competitive pricing, no hidden costs</span></div></div>
+      <div class="feat"><div class="feat-icon">⚡</div><div><strong>Fast Delivery</strong><span>Same-day delivery in Kampala</span></div></div>
+      <div class="feat"><div class="feat-icon">🔋</div><div><strong>Battery Testing Free</strong><span>Free battery check & installation</span></div></div>
+      <div class="feat"><div class="feat-icon">📞</div><div><strong>Expert Advice</strong><span>10+ years experience, we know cars</span></div></div>
+      <div class="feat"><div class="feat-icon">🚗</div><div><strong>All Vehicle Types</strong><span>Cars, trucks, motorcycles & more</span></div></div>
+    </div>
+  </section>
+
+  <!-- ORDER BANNER -->
+  <div class="cta-band">
+    <div class="cta-text">
+    <h2>Can't Find Your Part? Ask Us!</h2>
+    <p>Send us a photo or description of your part and we'll help you find it. WhatsApp us for a price quote.</p>
+    </div>
+    <div class="cta-btns">
+      <a href="https://wa.me/256784116809?text=I%20need%20a%20specific%20spare%20part%2C%20can%20you%20help%3F" target="_blank" class="btn btn-white">💬 WhatsApp Us</a>
+      <a href="tel:+256700413989" class="btn btn-ghost-white">📞 Call Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============= PRODUCTS PAGE ============= -->
+<div id="page-products" class="page">
+  <div class="breadcrumb">Home / <span>Products</span></div>
+  <section>
+    <div class="sec-head">
+      <div class="t-label">Everything You Need</div>
+      <div class="t-h1">All <span class="t-accent">Spare Parts</span></div>
+      <p class="sec-sub">Browse our complete catalogue of car, motorcycle, and truck spare parts.</p>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-row">
+      <input type="text" id="productSearch" placeholder="Search parts (e.g. Toyota filter, brake pads, battery...)" oninput="filterProducts()">
+      <button onclick="filterProducts()">🔍</button>
+    </div>
+
+    <!-- CATEGORIES -->
+    <div class="filter-strip" id="catBar">
+      <button class="f-btn active" onclick="filterCat('all', this)">All Parts</button>
+      <button class="f-btn" onclick="filterCat('car', this)">🚗 Car Parts</button>
+      <button class="f-btn" onclick="filterCat('moto', this)">🏍️ Motorcycle</button>
+      <button class="f-btn" onclick="filterCat('engine', this)">⚙️ Engine</button>
+      <button class="f-btn" onclick="filterCat('brake', this)">🛑 Brakes</button>
+      <button class="f-btn" onclick="filterCat('battery', this)">🔋 Batteries</button>
+      <button class="f-btn" onclick="filterCat('filter', this)">🔵 Filters</button>
+      <button class="f-btn" onclick="filterCat('tyre', this)">⭕ Tyres</button>
+      <button class="f-btn" onclick="filterCat('truck', this)">🚛 Trucks</button>
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <div class="grid-products" id="productsGrid">
+      <!-- CAR PARTS -->
+      <div class="product-card" data-cat="car engine">
+        <div class="product-thumb thumb-e"><div class="gallery-bg bg3">🔩</div></div>
+        <div class="product-body">
+          <div class="p-cat">Car / Engine Parts</div>
+          <div class="p-name">Timing Belt - Toyota</div>
+          <div class="p-desc">Timing belt for Toyota Harrier, Surf, RAV4, Hilux. High tensile strength, long life.</div>
+          <div class="p-price">UGX 45,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Toyota%20Timing%20Belt" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="car engine">
+        <div class="product-thumb thumb-e"><div class="gallery-bg bg3">⚙️</div></div>
+        <div class="product-body">
+          <div class="p-cat">Engine Parts</div>
+          <div class="p-name">Alternator - Nissan</div>
+          <div class="p-desc">12V alternator for Nissan Premio, Bluebird, Tiida. Reconditioned & tested.</div>
+          <div class="p-price">UGX 180,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Nissan%20Alternator" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="brake car">
+        <div class="product-thumb thumb-k"><div class="gallery-bg bg2">🛑</div></div>
+        <div class="product-badge-pill">POPULAR</div>
+        <div class="product-body">
+          <div class="p-cat">Brake Parts</div>
+          <div class="p-name">Brake Disc - Toyota</div>
+          <div class="p-desc">Front brake disc rotor for Toyota Corolla, Axio, Premio. Ventilated design.</div>
+          <div class="p-price">UGX 75,000 <small>/ pair</small></div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Toyota%20Brake%20Disc" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="brake car">
+        <div class="product-thumb thumb-k"><div class="gallery-bg bg2">🔧</div></div>
+        <div class="product-body">
+          <div class="p-cat">Brake Parts</div>
+          <div class="p-name">Brake Pads - Front Set</div>
+          <div class="p-desc">High-friction brake pads for cars and SUVs. Low dust, quiet performance.</div>
+          <div class="p-price">UGX 55,000 <small>/ set</small></div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Front%20Brake%20Pads" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="brake car">
+        <div class="product-thumb thumb-k"><div class="gallery-bg bg2">🪛</div></div>
+        <div class="product-body">
+          <div class="p-cat">Brake Parts</div>
+          <div class="p-name">Wheel Cylinder - Rear</div>
+          <div class="p-desc">Hydraulic wheel cylinder for drum brake systems. Multiple models available.</div>
+          <div class="p-price">UGX 35,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Rear%20Wheel%20Cylinder" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="battery">
+        <div class="product-thumb thumb-b"><div class="gallery-bg bg4">🔋</div></div>
+        <div class="product-badge-pill">HOT</div>
+        <div class="product-body">
+          <div class="p-cat">Batteries</div>
+          <div class="p-name">Exide Car Battery 45Ah</div>
+          <div class="p-desc">Maintenance-free car battery. Fits Toyota Corolla, Honda Fit, Nissan Note.</div>
+          <div class="p-price">UGX 220,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Exide%20Battery%2045Ah" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="battery">
+        <div class="product-thumb thumb-b"><div class="gallery-bg bg4">⚡</div></div>
+        <div class="product-body">
+          <div class="p-cat">Batteries</div>
+          <div class="p-name">Amaron Truck Battery 100Ah</div>
+          <div class="p-desc">Heavy-duty Amaron battery for trucks, lorries and heavy commercial vehicles.</div>
+          <div class="p-price">UGX 420,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Amaron%20Truck%20Battery%20100Ah" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="filter car">
+        <div class="product-thumb thumb-f"><div class="gallery-bg bg1">🔵</div></div>
+        <div class="product-body">
+          <div class="p-cat">Filters</div>
+          <div class="p-name">Oil Filter - Toyota</div>
+          <div class="p-desc">Genuine-quality oil filter. Fits Harrier, Prado, Hiace, Land Cruiser.</div>
+          <div class="p-price">UGX 25,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Toyota%20Oil%20Filter" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="filter car">
+        <div class="product-thumb thumb-f"><div class="gallery-bg bg1">💨</div></div>
+        <div class="product-body">
+          <div class="p-cat">Filters</div>
+          <div class="p-name">Air Filter - Nissan</div>
+          <div class="p-desc">High-flow air filter for Nissan Tiida, Premio, Bluebird. Improves performance.</div>
+          <div class="p-price">UGX 30,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Nissan%20Air%20Filter" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="filter car">
+        <div class="product-thumb thumb-f"><div class="gallery-bg bg1">⛽</div></div>
+        <div class="product-body">
+          <div class="p-cat">Filters</div>
+          <div class="p-name">Fuel Filter - Isuzu</div>
+          <div class="p-desc">Diesel fuel filter for Isuzu Elf, NKR, NPR trucks. Protects injectors.</div>
+          <div class="p-price">UGX 35,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Isuzu%20Fuel%20Filter" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="tyre car">
+        <div class="product-thumb thumb-t"><div class="gallery-bg bg6">⭕</div></div>
+        <div class="product-body">
+          <div class="p-cat">Tyres</div>
+          <div class="p-name">Car Tyre 185/65R15</div>
+          <div class="p-desc">All-season car tyre. Fits Toyota Corolla, Honda Fit, Nissan Note.</div>
+          <div class="p-price">UGX 150,000 <small>/ tyre</small></div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Car%20Tyre%20185/65R15" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="moto">
+        <div class="product-thumb thumb-t"><div class="gallery-bg bg6">🏍️</div></div>
+        <div class="product-body">
+          <div class="p-cat">Motorcycle Parts</div>
+          <div class="p-name">Boda Chain & Sprocket</div>
+          <div class="p-desc">Heavy-duty chain and sprocket set for Honda CG125, Lifan, Bajaj Boxer.</div>
+          <div class="p-price">UGX 35,000 <small>/ set</small></div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Boda%20Chain%20and%20Sprocket" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+    
+      </div>
+      <div class="product-card" data-cat="truck engine">
+        <div class="product-thumb thumb-e"><div class="gallery-bg bg3">🚛</div></div>
+        <div class="product-body">
+          <div class="p-cat">Truck Parts</div>
+          <div class="p-name">Injector Nozzle - Isuzu</div>
+          <div class="p-desc">Diesel injector nozzle for Isuzu Elf NKR. Reconditioned & tested.</div>
+          <div class="p-price">UGX 120,000 <small>/ unit</small></div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Isuzu%20Injector%20Nozzle" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="car engine">
+        <div class="product-thumb thumb-e"><div class="gallery-bg bg3">💧</div></div>
+        <div class="product-body">
+          <div class="p-cat">Engine Parts</div>
+          <div class="p-name">Water Pump - Toyota</div>
+          <div class="p-desc">Cooling system water pump for Toyota Land Cruiser, Prado, Hilux.</div>
+          <div class="p-price">UGX 85,000</div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Toyota%20Water%20Pump" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+      <div class="product-card" data-cat="car">
+        <div class="product-thumb thumb-k"><div class="gallery-bg bg2">🔧</div></div>
+        <div class="product-badge-pill">NEW</div>
+        <div class="product-body">
+          <div class="p-cat">Car Parts</div>
+          <div class="p-name">Shock Absorber - Toyota</div>
+          <div class="p-desc">Front shock absorber for Toyota Corolla & Axio. Smooth ride guaranteed.</div>
+          <div class="p-price">UGX 95,000 <small>/ unit</small></div>
+          <a href="https://wa.me/256784116809?text=I%20need%20Toyota%20Shock%20Absorber" target="_blank" class="btn btn-wa">💬 Order Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTATION FORM -->
+  <section class="alt">
+    <div class="sec-head">
+      <div class="t-label">Can't Find Your Part?</div>
+      <div class="t-h1">Request a <span class="t-accent">Price Quote</span></div>
+      <p class="sec-sub">Tell us what you need and we'll get back to you with availability and pricing.</p>
+    </div>
+    <div style="max-width:600px">
+      <div class="form-row">
+        <label>Your Name</label>
+        <input type="text" placeholder="e.g. Bunjo Ibrahim">
+      </div>
+      <div class="form-row">
+        <label>Phone / WhatsApp</label>
+        <input type="tel" placeholder="e.g. 0700 000 000">
+      </div>
+      <div class="form-row">
+        <label>Vehicle Make & Model</label>
+        <input type="text" placeholder="e.g. Toyota Harrier 2004, Nissan Premio">
+      </div>
+      <div class="form-row">
+        <label>Part Needed</label>
+        <textarea placeholder="Describe the spare part you need. You can also send us a photo on WhatsApp."></textarea>
+      </div>
+      <a href="https://wa.me/256784116809?text=Hello!%20I%20need%20a%20spare%20part%20quote." target="_blank" class="btn btn-red">💬 Send via WhatsApp</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============= BATTERIES PAGE ============= -->
+<div id="page-batteries" class="page">
+  <div class="breadcrumb">Home / <span>Batteries</span></div>
+  <div class="battery-intro">
+    <div>
+      <div class="t-label">🔋 Power Solutions</div>
+      <div class="t-h1" style="margin:var(--s2) 0 var(--s3)">Quality <span class="t-accent">Batteries</span> for Every Vehicle</div>
+      <p style="font-size:var(--body);color:var(--sub);max-width:420px;line-height:1.65;font-weight:300;font-style:italic;margin-bottom:var(--s5)">From small sedans to heavy trucks, we stock the right battery. Free testing &amp; installation available.</p>
+      <a href="https://wa.me/256784116809?text=I%20need%20a%20battery%20quote" target="_blank" class="btn btn-red">💬 Get Battery Quote</a>
+    </div>
+    <div style="display:flex;gap:var(--s3)">
+      <div style="background:var(--surface);border:1px solid var(--wire);padding:var(--s5);text-align:center"><div style="font-size:2rem;margin-bottom:var(--s1)">🔋</div><div style="font-family:'Oswald',sans-serif;font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--sub)">Car</div></div>
+      <div style="background:var(--surface);border:1px solid var(--wire);padding:var(--s5);text-align:center"><div style="font-size:2rem;margin-bottom:var(--s1)">🚛</div><div style="font-family:'Oswald',sans-serif;font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--sub)">Truck</div></div>
+      <div style="background:var(--surface);border:1px solid var(--wire);padding:var(--s5);text-align:center"><div style="font-size:2rem;margin-bottom:var(--s1)">🏍️</div><div style="font-family:'Oswald',sans-serif;font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--sub)">Boda</div></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><div class="t-label">Car Batteries</div><div class="t-h1">Car &amp; SUV <span class="t-accent">Batteries</span></div></div>
+    <div class="grid-battery">
+      <div class="battery-card">
+        <span class="battery-icon">🔋</span>
+        <div class="b-brand">EXIDE</div>
+        <div class="b-name">Exide 45Ah — Small Cars</div>
+        <ul class="b-specs">
+          <li>Fits Honda Fit, Nissan Note, Toyota Vitz</li>
+          <li>Maintenance-free sealed design</li>
+          <li>12V — 45Ah capacity</li>
+          <li>Cold Crank Amps: 380A</li>
+          <li>18-month warranty</li>
+        </ul>
+        <div class="b-price">UGX 220,000</div>
+        <a href="https://wa.me/256784116809?text=I%20need%20Exide%2045Ah%20battery" target="_blank" class="btn btn-wa">💬 Order Now</a>
+      </div>
+      <div class="battery-card">
+        <span class="battery-icon">🔋</span>
+        <div class="b-brand">EXIDE</div>
+        <div class="b-name">Exide 70Ah — Medium Cars</div>
+        <ul class="b-specs">
+          <li>Toyota Corolla, Premio, Harrier</li>
+          <li>Maintenance-free with indicator</li>
+          <li>12V — 70Ah capacity</li>
+          <li>Cold Crank Amps: 540A</li>
+          <li>18-month warranty</li>
+        </ul>
+        <div class="b-price">UGX 280,000</div>
+        <a href="https://wa.me/256784116809?text=I%20need%20Exide%2070Ah%20battery" target="_blank" class="btn btn-wa">💬 Order Now</a>
+      </div>
+      <div class="battery-card">
+        <span class="battery-icon">⚡</span>
+        <div class="b-brand">AMARON</div>
+        <div class="b-name">Amaron 55Ah — Sedans</div>
+        <ul class="b-specs">
+          <li>Nissan Tiida, Bluebird, Primera</li>
+          <li>Super-life alloy tech</li>
+          <li>12V — 55Ah capacity</li>
+          <li>Vibration resistant</li>
+          <li>24-month warranty</li>
+        </ul>
+        <div class="b-price">UGX 255,000</div>
+        <a href="https://wa.me/256784116809?text=I%20need%20Amaron%2055Ah%20battery" target="_blank" class="btn btn-wa">💬 Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="sec-head"><div class="t-label">Heavy Duty</div><div class="t-h1">Truck &amp; <span class="t-accent">Commercial</span> Batteries</div></div>
+    <div class="grid-battery">
+      <div class="battery-card">
+        <span class="battery-icon">🚛</span>
+        <div class="b-brand">Chloride Exide</div>
+        <div class="b-name">Exide 100Ah — Trucks</div>
+        <ul class="b-specs">
+          <li>Isuzu Elf, NKR, NPR trucks</li>
+          <li>Heavy-duty performance</li>
+          <li>12V — 100Ah capacity</li>
+          <li>Deep cycle capable</li>
+          <li>24-month warranty</li>
+        </ul>
+        <div class="b-price">UGX 380,000</div>
+        <a href="https://wa.me/256784116809?text=I%20need%20Exide%20Truck%20Battery%20100Ah" target="_blank" class="btn btn-wa">💬 Order Now</a>
+      </div>
+      <div class="battery-card">
+        <span class="battery-icon">🔌</span>
+        <div class="b-brand">Uganda Battery</div>
+        <div class="b-name">Amaron 100Ah — Heavy Commercial</div>
+        <ul class="b-specs">
+          <li>Lorries, buses, heavy trucks</li>
+          <li>Built for extreme conditions</li>
+          <li>12V — 100Ah capacity</li>
+          <li>BHP technology</li>
+          <li>24-month warranty</li>
+        </ul>
+        <div class="b-price">UGX 420,000</div>
+        <a href="https://wa.me/256784116809?text=I%20need%20Amaron%20100Ah%20Truck%20Battery" target="_blank" class="btn btn-wa">💬 Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BATTERY SERVICES -->
+  <div class="cta-band">
+    <div class="cta-text">
+    <h2>🔋 Free Battery Testing!</h2>
+    <p>Bring your vehicle to our shop in Kibuye for a FREE battery test. We'll tell you if it needs replacing.</p>
+    </div>
+    <div class="cta-btns">
+      <a href="https://wa.me/256784116809?text=I%20want%20a%20free%20battery%20test" target="_blank" class="btn btn-white">💬 Book Free Test</a>
+      <a href="tel:+256700413989" class="btn btn-ghost-white">📞 Call Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============= SERVICES PAGE ============= -->
+<div id="page-services" class="page">
+  <div class="breadcrumb">Home / <span>Services</span></div>
+  <section>
+    <div class="sec-head">
+      <div class="t-label">What We Do</div>
+      <div class="t-h1">Our <span class="t-accent">Services</span></div>
+      <p class="sec-sub">Beyond selling spare parts, we offer a range of services to keep your vehicle running smoothly.</p>
+    </div>
+    <div class="grid-services">
+      <div class="service-card">
+        <div class="s-num">01</div>
+        <div class="s-icon">🔧</div>
+        <div class="s-title">Spare Parts Supply</div>
+        <div class="s-desc">We stock thousands of genuine and quality parts for cars, trucks, and motorcycles. Toyota, Nissan, Honda, Isuzu, Suzuki, and more. If we don't have it, we'll source it for you.</div>
+      </div>
+      <div class="service-card">
+        <div class="s-num">02</div>
+        <div class="s-icon">🔋</div>
+        <div class="s-title">Battery Replacement</div>
+        <div class="s-desc">We replace car, truck, and motorcycle batteries on the spot. Bring your vehicle to our Kibuye shop and we'll swap your battery quickly. Old battery disposal included.</div>
+      </div>
+      <div class="service-card">
+        <div class="s-num">03</div>
+        <div class="s-icon">⚡</div>
+        <div class="s-title">Free Battery Testing</div>
+        <div class="s-desc">Not sure if your battery is dying? Come in for a FREE battery health check. We test voltage, cold cranking amps, and overall condition using professional equipment.</div>
+      </div>
+      <div class="service-card">
+        <div class="s-num">04</div>
+        <div class="s-icon">⚙️</div>
+        <div class="s-title">Parts Installation</div>
+        <div class="s-desc">Basic installation services available for select parts including batteries, oil filters, air filters, and brake pads. Ask us at the shop.</div>
+      </div>
+      <div class="service-card">
+        <div class="s-num">05</div>
+        <div class="s-icon">🚚</div>
+        <div class="s-title">Delivery Around Kampala</div>
+        <div class="s-desc">We deliver spare parts to your location in Kampala. Same-day delivery for orders placed before 2PM. WhatsApp us your order and location to arrange delivery.</div>
+      </div>
+      <div class="service-card">
+        <div class="s-num">06</div>
+        <div class="s-icon">💬</div>
+        <div class="s-title">Part Sourcing & Quotes</div>
+        <div class="s-desc">Can't find a specific part? Send us a photo or description on WhatsApp and we'll source it from our network of suppliers across Kampala. Price quotes within hours.</div>
+      </div>
+    </div>
+  </section>
+  <div class="cta-band">
+    <div class="cta-text">
+    <h2>Need a Service? Call or WhatsApp!</h2>
+    <p>Mon–Sat: 8:00 AM – 7:00 PM &nbsp;|&nbsp; Sun: 9:00 AM – 3:00 PM</p>
+    </div>
+    <div class="cta-btns">
+      <a href="https://wa.me/256700000000" target="_blank" class="btn btn-white">💬 WhatsApp</a>
+      <a href="tel:+256700000000" class="btn btn-ghost-white">📞 +256 700 000 000</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============= GALLERY PAGE ============= -->
+<div id="page-gallery" class="page">
+  <div class="breadcrumb">Home / <span>Gallery</span></div>
+  <section>
+    <div class="sec-head">
+      <div class="t-label">Our Shop</div>
+      <div class="t-h1">Photo <span class="t-accent">Gallery</span></div>
+      <p class="sec-sub">Take a look inside Kibuye Motor Spares &amp; Batteries — your neighbourhood auto parts shop.</p>
+    </div>
+    <div class="gallery-mosaic">
+      <div class="gal-item spanr bg3" style="font-size:5rem">🏪<div class="gal-hover"><span>Our Shop</span></div></div>
+      <div class="gal-item bg4" style="font-size:4rem">🔋<div class="gal-hover"><span>Batteries</span></div></div>
+      <div class="gal-item bg1" style="font-size:4rem">🔵<div class="gal-hover"><span>Filters</span></div></div>
+      <div class="gal-item span2 bg2" style="font-size:4rem">🛑<div class="gal-hover"><span>Brake Parts</span></div></div>
+      <div class="gal-item bg6" style="font-size:4rem">⭕<div class="gal-hover"><span>Tyres</span></div></div>
+      <div class="gal-item bg5" style="font-size:4rem">⚙️<div class="gal-hover"><span>Engine Parts</span></div></div>
+      <div class="gal-item bg4" style="font-size:4rem">🚛<div class="gal-hover"><span>Truck Parts</span></div></div>
+      <div class="gallery-item bg3" style="font-size:4rem">🏍️<div class="gal-hover"><span>Boda Parts</span></div></div>
+      <div class="gal-item span2 spanr bg1" style="font-size:5rem">🔩<div class="gal-hover"><span>Spare Parts Shelves</span></div></div>
+      <div class="gal-item bg6" style="font-size:4rem">🚗<div class="gal-hover"><span>Car Parts</span></div></div>
+      <div class="gal-item bg2" style="font-size:4rem">🔧<div class="gal-hover"><span>Tools & Parts</span></div></div>
+    </div>
+    
+    <div style="text-align:center">
+      <p style="color:var(--muted);margin-bottom:1.5rem">Want to see more? Follow us on WhatsApp for daily stock updates.</p>
+      <a href="https://wa.me/256784116809?text=Send%20me%20your%20latest%20stock%20photos" target="_blank" class="btn btn-red">💬 Get Stock Updates</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============= ABOUT PAGE ============= -->
+<div id="page-about" class="page">
+  <div class="breadcrumb">Home / <span>About Us</span></div>
+  <section>
+    <div class="about-split">
+      <div class="about-visual-side" style="min-height:340px">
+        <div class="about-big-icon">🏪</div>
+        <div class="about-years">
+          <span class="n">10+</span>
+          <span class="l">Years of Trust</span>
+        </div>
+      </div>
+      <div class="about-text-side">
+        <div class="sec-head">
+          <div class="t-label">Our Story</div>
+          <div class="t-h1">About <span class="t-accent">Bakiddawo Motor</span> Spares</div>
+          <p class="sec-sub">We started as a small roadside spare parts stall in Kibuye, near Muganzilwazza, and have grown into one of the most trusted motor spares shops in Kampala.</p>
+        </div>
+        <p class="about-body">We believe everyone deserves access to quality spare parts at fair prices — whether you're driving a small Toyota Vitz or a heavy Isuzu truck. Our team has deep knowledge of Ugandan roads and vehicle needs.</p>
+        <div class="feature-grid">
+          <div class="feat"><div class="feat-icon">🚗</div><div><strong>Passenger Cars</strong><span>Toyota, Nissan, Honda, Subaru</span></div></div>
+          <div class="feat"><div class="feat-icon">🏍️</div><div><strong>Motorcycles</strong><span>Boda Boda, all models</span></div></div>
+          <div class="feat"><div class="feat-icon">🚛</div><div><strong>Trucks & Lorries</strong><span>Isuzu, Tata, Mitsubishi</span></div></div>
+          <div class="feat"><div class="feat-icon">🚐</div><div><strong>Matatus & Buses</strong><span>Commercial vehicles</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="sec-head">
+      <div class="t-label">Why Choose Us</div>
+      <div class="t-h1">What Makes Us <span class="t-accent">Different</span></div>
+    </div>
+    <div class="grid-services">
+      <div class="service-card">
+        <div class="s-icon">🎯</div>
+        <div class="s-title">Trusted for 10+ Years</div>
+        <div class="s-desc">We've built our reputation one customer at a time, right here in Kibuye. Our customers come back because we never compromise on quality or honesty.</div>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">💰</div>
+        <div class="s-title">Fair & Transparent Prices</div>
+        <div class="s-desc">No hidden charges. No inflated prices for first-time buyers. We give everyone the same honest price. Ask us for a quote and compare — we're confident.</div>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">📦</div>
+        <div class="s-title">5,000+ Parts in Stock</div>
+        <div class="s-desc">We carry a huge range of parts so you can find what you need today. No waiting weeks for orders. Walk in and walk out with your part.</div>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">🤝</div>
+        <div class="s-title">Honest Expert Advice</div>
+        <div class="s-desc">We'll tell you honestly if you need a part or not. We won't push you to buy something you don't need. Our team knows cars and wants to help you, not just sell to you.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============= CONTACT PAGE ============= -->
+<div id="page-contact" class="page">
+  <div class="breadcrumb">Home / <span>Contact Us</span></div>
+  <section>
+    <div class="sec-head">
+      <div class="t-label">Find Us</div>
+      <div class="t-h1">Get In <span class="t-accent">Touch</span></div>
+      <p class="sec-sub">We're easy to find in Kibuye. Come visit us or reach out on WhatsApp — we respond fast!</p>
+    </div>
+    <div class="contact-wrap">
+      <div>
+        <div class="contact-info-side">
+          <div class="c-item">
+            <div class="c-icon">📞</div>
+            <div class="c-detail">
+              <strong>Call Us</strong>
+              <a href="tel:+256700413989">+256 700 413 989</a>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">💬</div>
+            <div class="c-detail">
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/256784116809" target="_blank">+256 784 116 809 (Chat Now)</a>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">📧</div>
+            <div class="c-detail">
+              <strong>Email</strong>
+              <a href="/cdn-cgi/l/bunjoibrahim@gmail.com"><span class="__cf_email__" data-cfemail="bunjoibrahim@gmail.com">[email&#160;protected]</span></a>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">📍</div>
+            <div class="c-detail">
+              <strong>Location</strong>
+              <span>Kibuye, Near Muganzilwazza, Kampala, Uganda</span>
+            </div>
+          </div>
+          <hr style="border-color:var(--border);margin-bottom:1.5rem">
+          
+          <h5 style="font-family:'Oswald',sans-serif;font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--sub);margin-bottom:var(--s3)">Opening Hours</h5><table style="width:100%;border-collapse:collapse">
+            <tr><td style="padding:7px 0;font-size:0.8rem;border-bottom:1px solid var(--wire2)">Monday – Friday</td><td style="padding:7px 0;font-size:0.8rem;text-align:right;color:var(--go);font-weight:500;border-bottom:1px solid var(--wire2)">8:00 AM – 7:00 PM</td></tr>
+            <tr><td style="padding:7px 0;font-size:0.8rem;border-bottom:1px solid var(--wire2)">Saturday</td><td style="padding:7px 0;font-size:0.8rem;text-align:right;color:var(--go);font-weight:500;border-bottom:1px solid var(--wire2)">8:00 AM – 7:00 PM</td></tr>
+            <tr><td style="padding:7px 0;font-size:0.8rem;border-bottom:1px solid var(--wire2)">Sunday</td><td style="padding:7px 0;font-size:0.8rem;text-align:right;color:var(--go);font-weight:500;border-bottom:1px solid var(--wire2)">9:00 AM – 3:00 PM</td></tr>
+          </table>
+        </div>
+
+        <!-- GOOGLE MAP -->
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7578!2d32.5574!3d0.3028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb2d5c8a5b5d%3A0x8b3f5c8a5b5d8b3f!2sKibuye%2C%20Kampala%2C%20Uganda!5e0!3m2!1sen!2sug!4v1620000000000!5m2!1sen!2sug"
+            allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-form-side">
+          <h3>Send Us a Message</h3>
+          <div>
+            <div class="form-row">
+              <label>Your Name</label>
+              <input type="text" id="cName" placeholder="Bunjo Ibrahim">
+            </div>
+            <div class="form-row">
+              <label>Phone / WhatsApp</label>
+              <input type="tel" id="cPhone" placeholder="0784116809">
+            </div>
+            <div class="form-row">
+              <label>I'm Inquiring About</label>
+              <select id="cSubject">
+                <option>Spare Parts</option>
+                <option>Battery</option>
+                <option>Price Quote</option>
+                <option>Delivery</option>
+                <option>Battery Testing</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label>Message</label>
+              <textarea id="cMessage" placeholder="Tell us what you need. You can also describe your car or part..."></textarea>
+            </div>
+            <button onclick="sendContactViaWA()" class="btn btn-red" style="width:100%;justify-content:center">💬 Send via WhatsApp</button>
+            
+            <a href="tel:+256700413989" class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:var(--s3)">📞 Call Instead</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">BAKIDDAWO <span>MOTOR</span> SPARE</div>
+      <p class="footer-tagline">Your trusted spare parts & battery shop in Kibuye, near Muganzilwazza, Kampala. Quality parts, fair prices, expert service for 10+ years.</p>
+      <div class="footer-actions">
+        <a href="https://wa.me/256784116809" target="_blank" style="background:#25D366;color:white;padding:10px 16px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:0.9rem;letter-spacing:1px">💬 WHATSAPP</a>
+        <a href="tel:+256700413989" style="background:var(--primary);color:white;padding:10px 16px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:0.9rem;letter-spacing:1px">📞 CALL</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Products</h5>
+      <ul>
+        <li><a onclick="showPage('products')">Car Spare Parts</a></li>
+        <li><a onclick="showPage('batteries')">Car Batteries</a></li>
+        <li><a onclick="showPage('batteries')">Truck Batteries</a></li>
+        <li><a onclick="showPage('products')">Filters</a></li>
+        <li><a onclick="showPage('products')">Tyres</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a onclick="showPage('services')">Parts Supply</a></li>
+        <li><a onclick="showPage('services')">Battery Testing</a></li>
+        <li><a onclick="showPage('services')">Battery Replacement</a></li>
+        <li><a onclick="showPage('services')">Installation</a></li>
+        <li><a onclick="showPage('services')">Delivery</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a onclick="showPage('about')">About Us</a></li>
+        <li><a onclick="showPage('gallery')">Gallery</a></li>
+        <li><a onclick="showPage('contact')">Contact</a></li>
+        <li><a href="https://wa.me/256784116809" target="_blank">Order Now</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Bakiddawo Motor Spares & Batteries. Kibuye, Near Muganzilwazza, Kampala, Uganda.</span>
+    <span>📞 +256 700413989</span>
+  </div>
+</footer>
+
+<script>
+window.showPage = function(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + page).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+
+window.toggleMenu = function() {
+  const menu = document.getElementById('mobileMenu');
+  menu.classList.toggle('open');
+};
+
+window.filterCat = function(cat, btn) {
+  document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const cards = document.querySelectorAll('#productsGrid .product-card');
+  cards.forEach(card => {
+    if (cat === 'all' || card.dataset.cat.includes(cat)) {
+      card.classList.remove('hidden-item');
+    } else {
+      card.classList.add('hidden-item');
+    }
+  });
+};
+
+window.filterProducts = function() {
+  const query = document.getElementById('productSearch').value.toLowerCase();
+  const cards = document.querySelectorAll('#productsGrid .product-card');
+  cards.forEach(card => {
+    const text = card.innerText.toLowerCase();
+    if (!query || text.includes(query)) {
+      card.classList.remove('hidden-item');
+    } else {
+      card.classList.add('hidden-item');
+    }
+  });
+  if (query) {
+    document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+    document.querySelector('.f-btn').classList.add('active');
+  }
+};
+
+window.sendContactViaWA = function() {
+  const name = document.getElementById('cName').value || 'Customer';
+  const phone = document.getElementById('cPhone').value || '';
+  const subject = document.getElementById('cSubject').value || 'Enquiry';
+  const msg = document.getElementById('cMessage').value || '';
+  const text = `Hello! My name is ${name}. Phone: ${phone}. Inquiry about: ${subject}. Message: ${msg}`;
+  window.open('https://wa.me/256784116809?text=' + encodeURIComponent(text), '_blank');
+};
+</script>
+</body>
+</html>
